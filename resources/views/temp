@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+</head>
+<body>
+    <!-- comment -->
+    <h1>My Profile</h1>
+    <p>Name : Kanathuch Krabthip</p>
+
+    <p>My Hobby</p>
+    <ul>
+        <li>Sleep</li>
+        <li>Games</li>
+        <li>Vibe Coding</li>
+    <p>My Skill</p>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+    </ul>
+</body>
+</html>
